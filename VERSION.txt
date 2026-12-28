@@ -1,0 +1,4 @@
+Project: PXD021538 Computational Audit and Sample-Level XIC Pipeline
+Release: 0.1.1
+Release date: 2026-12-28
+Status: Windows verified; prepared for public GitHub publication. Not yet uploaded to GitHub or archived with Zenodo.

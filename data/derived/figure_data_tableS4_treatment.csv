@@ -1,0 +1,53 @@
+﻿analyte,group,group_n,published_mean_XIC_x1e5,detected_n,source_status,source_string,ANOVA_p,Dunn_posthoc
+α-defensin 1,G1,19,2.2,19,numeric,2.2 ± 2.3 (19),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 1,G2,8,2.3,8,numeric,2.3 ± 1.8 (8),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 1,G3,8,0.6,5,numeric,0.6 ± 0.8 (5),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 1,HC,34,0.5,24,numeric,0.5 ± 0.6 (24),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 2,G1,19,1.5,19,numeric,1.5 ± 1.5 (19),p = 0.0003,"G1 vs G3*, G1 vs HC**, G2 vs HC*"
+α-defensin 2,G2,8,1.5,7,numeric,1.5 ± 1.2 (7),p = 0.0003,"G1 vs G3*, G1 vs HC**, G2 vs HC*"
+α-defensin 2,G3,8,0.4,5,numeric,0.4 ± 0.6 (5),p = 0.0003,"G1 vs G3*, G1 vs HC**, G2 vs HC*"
+α-defensin 2,HC,34,0.4,27,numeric,0.4 ± 0.4 (27),p = 0.0003,"G1 vs G3*, G1 vs HC**, G2 vs HC*"
+α-defensin 3,G1,19,0.7,16,numeric,0.7 ± 0.5 (16),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 3,G2,8,0.8,8,numeric,0.8 ± 0.5 (8),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 3,G3,8,0.2,2,numeric,0.2 ± 0.4 (2),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 3,HC,34,0.2,17,numeric,0.2 ± 0.3 (17),p < 0.0001,"G1 vs G3*, G2 vs G3*, G1 vs HC***, G2 vs HC**"
+α-defensin 4,G1,19,0.2,8,numeric,0.2 ± 0.3 (8),p = 0.0004,"G1 vs G2*, G2 vs G3**, G2 vs HC***"
+α-defensin 4,G2,8,0.4,8,numeric,0.4 ± 0.2 (8),p = 0.0004,"G1 vs G2*, G2 vs G3**, G2 vs HC***"
+α-defensin 4,G3,8,0.04,2,numeric,0.04 ± 0.08 (2),p = 0.0004,"G1 vs G2*, G2 vs G3**, G2 vs HC***"
+α-defensin 4,HC,34,0.05,11,numeric,0.05 ± 0.1 (11),p = 0.0004,"G1 vs G2*, G2 vs G3**, G2 vs HC***"
+Tβ4,G1,19,0.5,14,numeric,0.5 ± 0.6 (14),p = 0.002,"G2 vs G3**, G2 vs HC**"
+Tβ4,G2,8,1.1,8,numeric,1.1 ± 0.9 (8),p = 0.002,"G2 vs G3**, G2 vs HC**"
+Tβ4,G3,8,0.2,3,numeric,0.2 ± 0.4 (3),p = 0.002,"G2 vs G3**, G2 vs HC**"
+Tβ4,HC,34,0.2,16,numeric,0.2 ± 0.4 (16),p = 0.002,"G2 vs G3**, G2 vs HC**"
+Stath. 2P,G1,19,8.8,19,numeric,8.8 ± 7.7 (19),p < 0.0001,"G1 vs HC***, G2 vs HC*, G3 vs HC***"
+Stath. 2P,G2,8,5.9,6,numeric,5.9 ± 4.4 (6),p < 0.0001,"G1 vs HC***, G2 vs HC*, G3 vs HC***"
+Stath. 2P,G3,8,11.0,8,numeric,11.0 ± 7.1 (8),p < 0.0001,"G1 vs HC***, G2 vs HC*, G3 vs HC***"
+Stath. 2P,HC,34,1.1,33,numeric,1.1 ± 0.9 (33),p < 0.0001,"G1 vs HC***, G2 vs HC*, G3 vs HC***"
+Stath. des1-9,G1,19,0.5,16,numeric,0.5 ± 0.6 (16),p = 0.0002,"G1 vs HC**, G3 vs HC**"
+Stath. des1-9,G2,8,0.6,6,numeric,0.6 ± 0.9 (6),p = 0.0002,"G1 vs HC**, G3 vs HC**"
+Stath. des1-9,G3,8,0.8,7,numeric,0.8 ± 0.6 (7),p = 0.0002,"G1 vs HC**, G3 vs HC**"
+Stath. des1-9,HC,34,0.08,24,numeric,0.08 ± 0.1 (24),p = 0.0002,"G1 vs HC**, G3 vs HC**"
+P-C peptide,G1,19,9.3,19,numeric,9.3 ± 5.1 (19),p = 0.01,G3 vs HC*
+P-C peptide,G2,8,8.6,6,numeric,8.6 ± 12.6 (6),p = 0.01,G3 vs HC*
+P-C peptide,G3,8,12.3,8,numeric,12.3 ± 6.9 (8),p = 0.01,G3 vs HC*
+P-C peptide,HC,34,5.6,34,numeric,5.6 ± 4.4 (34),p = 0.01,G3 vs HC*
+Cyst. B tot,G1,19,2.0,18,numeric,2.0 ± 2.2 (18),p = 0.006,"G1 vs HC*, G2 vs HC*"
+Cyst. B tot,G2,8,1.9,8,numeric,1.9 ± 1.6 (8),p = 0.006,"G1 vs HC*, G2 vs HC*"
+Cyst. B tot,G3,8,0.9,7,numeric,0.9 ± 1.2 (7),p = 0.006,"G1 vs HC*, G2 vs HC*"
+Cyst. B tot,HC,34,9.3,27,numeric,9.3 ± 5.1 (27),p = 0.006,"G1 vs HC*, G2 vs HC*"
+Cyst A,G1,19,1.8,17,numeric,1.8 ± 1.6 (17),p = 0.02,G2 vs HC*
+Cyst A,G2,8,2.9,8,numeric,2.9 ± 1.9 (8),p = 0.02,G2 vs HC*
+Cyst A,G3,8,1.2,7,numeric,1.2 ± 0.9 (7),p = 0.02,G2 vs HC*
+Cyst A,HC,34,1.0,29,numeric,1.0 ± 0.9 (29),p = 0.02,G2 vs HC*
+S100A8 tot,G1,19,1.1,12,numeric,1.1 ± 1.5 (12),p < 0.0001,"G1 vs HC***, G2 vs HC**"
+S100A8 tot,G2,8,0.9,6,numeric,0.9 ± 1.1 (6),p < 0.0001,"G1 vs HC***, G2 vs HC**"
+S100A8 tot,G3,8,0.4,4,numeric,0.4 ± 0.5 (4),p < 0.0001,"G1 vs HC***, G2 vs HC**"
+S100A8 tot,HC,34,0.08,5,numeric,0.08 ± 0.2 (5),p < 0.0001,"G1 vs HC***, G2 vs HC**"
+S100A8-SNO,G1,19,1.1,9,numeric,1.1 ± 2.3 (9),p < 0.0001,"G1 vs G3*, G1 vs HC***"
+S100A8-SNO,G2,8,0.7,3,numeric,0.7 ± 1.0 (3),p < 0.0001,"G1 vs G3*, G1 vs HC***"
+S100A8-SNO,G3,8,,,ND,Not detected,p < 0.0001,"G1 vs G3*, G1 vs HC***"
+S100A8-SNO,HC,34,,,ND,Not detected,p < 0.0001,"G1 vs G3*, G1 vs HC***"
+S100A9(S) tot,G1,19,1.1,18,numeric,1.1 ± 1.5 (18),p < 0.0001,"G1 vs HC***, G2 vs HC*"
+S100A9(S) tot,G2,8,0.9,7,numeric,0.9 ± 1.1 (7),p < 0.0001,"G1 vs HC***, G2 vs HC*"
+S100A9(S) tot,G3,8,0.4,7,numeric,0.4 ± 0.5 (7),p < 0.0001,"G1 vs HC***, G2 vs HC*"
+S100A9(S) tot,HC,34,,,ambiguous,0. .5 ± 0.8 (16),p < 0.0001,"G1 vs HC***, G2 vs HC*"

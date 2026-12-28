@@ -1,0 +1,9 @@
+sample_id,group,analyte,detection_status,xic_area,leu_measured_area,leu_expected_area_25uM,tpc_ug_ml,treatment_group,run_id,instrument,fragmentation,technical_replicate
+SYN_AD_01,AD,Thymosin_beta4,detected,125000,98000,102000,820,G1,run_demo_01,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_AD_02,AD,Thymosin_beta4,detected,141000,103000,102000,790,G1,run_demo_02,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_AD_03,AD,Thymosin_beta4,not_detected,,,,850,G2,run_demo_03,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_AD_04,AD,Thymosin_beta4,missing,,,,,,,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_HC_01,HC,Thymosin_beta4,detected,42000,100000,102000,1060,HC,run_demo_05,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_HC_02,HC,Thymosin_beta4,not_detected,,,,990,HC,run_demo_06,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_HC_03,HC,Thymosin_beta4,detected,51000,104000,102000,1110,HC,run_demo_07,low_res_RP_HPLC_ESI_MS,NA,1
+SYN_HC_04,HC,Thymosin_beta4,missing,,,,,,,low_res_RP_HPLC_ESI_MS,NA,1

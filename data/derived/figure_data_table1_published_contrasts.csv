@@ -1,0 +1,25 @@
+﻿analyte,AD_mean_XIC_x1e5,AD_SD,AD_detection,HC_mean_XIC_x1e5,HC_SD,HC_detection,published_significance,published_p_text,AD_over_HC_mean_ratio
+P-C peptide,9.8,7.7,33/35,5.9,4.4,34/34,Significant,0.02; AD↑,1.6610169491525424
+Statherin 2P,9.7,9.6,35/35,1.1,0.9,33/34,Significant,<0.0001; AD↑,8.818181818181817
+Statherin desF43,1.5,1.3,35/35,0.4,0.7,33/34,Significant,<0.0001; AD↑,3.75
+Statherin des1–9,0.6,0.6,29/37,0.08,0.1,24/34,Significant,<0.0001; AD↑,7.5
+Statherin des1–13,0.2,0.3,24/35,0.08,0.1,16/34,Significant,0.01; AD↑,2.5
+Histatin-1 1P,1.6,1.5,33/35,0.8,0.8,28/34,Significant,0.01; AD↑,2.0
+Histatin-1 0P,0.3,0.4,24/35,0.1,0.2,17/34,Significant,0.02; AD↑,2.9999999999999996
+Cystatin A,1.9,1.6,32/35,1.0,0.9,29/34,Significant,0.007; AD↑,1.9
+Cystatin B-SSG,0.9,1.2,29/35,0.3,0.3,27/34,Significant,0.006; AD↑,3.0
+Cystatin B-SSC,0.2,0.3,20/35,0.08,0.1,18/34,NS,Not significant (•),2.5
+Cystatin B-SS dimer,0.6,0.5,31/35,0.2,0.3,27/34,Significant,0.0006; AD↑,2.9999999999999996
+Cystatin B total,1.7,1.9,33/35,0.6,0.6,27/34,Significant,0.002; AD↑,2.8333333333333335
+α-defensin 1,1.8,2.0,32/35,0.5,0.6,24/34,Significant,0.0001; AD↑,3.6
+α-defensin 2,1.2,1.3,30/35,0.4,0.4,27/34,Significant,0.0009; AD↑,2.9999999999999996
+α-defensin 3,0.6,0.5,25/35,0.2,0.3,17/34,Significant,0.0003; AD↑,2.9999999999999996
+α-defensin 4,0.2,0.3,13/35,0.05,0.1,11/34,Significant,0.01; AD↑,4.0
+α-defensin total,3.9,4.0,32/35,1.2,1.5,24/34,Significant,0.0005; AD↑,3.25
+Thymosin β4,0.7,0.8,25/35,0.2,0.4,16/34,Significant,0.01; AD↑,3.4999999999999996
+S100A8,0.6,1.3,9/35,0.04,0.2,2/34,Significant,0.02; AD↑,15.0
+S100A8 hyperoxidized,0.2,0.4,5/35,0.04,0.2,3/34,NS,Not significant (•),5.0
+S100A8 total,1.6,2.7,22/35,0.08,0.2,5/34,Significant,<0.0001; AD↑,20.0
+"S100A9(S), all proteoforms",3.3,3.2,32/35,0.5,0.8,16/34,Significant,<0.0001; AD↑,6.6
+S100A9(L)-SSG,1.5,2.4,22/35,0.3,0.4,16/34,Significant,0.004; AD↑,5.0
+S100A9 total,4.8,5.4,33/35,0.9,1.2,19/35,Significant,<0.0001; AD↑,5.333333333333333
