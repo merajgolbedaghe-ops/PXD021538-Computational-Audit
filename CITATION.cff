@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "If you use this research software, please cite the versioned release and the associated PRIDE study publication."
 title: "PXD021538 Computational Audit and Sample-Level XIC Pipeline"
 version: 0.1.1
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25723528
+url: "https://github.com/merajgolbedaghe-ops/PXD021538-Computational-Audit"
 authors:
   - family-names: Golbedagh
     given-names: Meraj
