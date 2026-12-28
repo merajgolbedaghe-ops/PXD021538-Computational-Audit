@@ -1,6 +1,8 @@
 # PXD021538 Computational Audit and XIC Pipeline
 
 **Code release:** v0.1.1 (Windows verified; research prototype)  
+**Zenodo version DOI:** [10.5281/zenodo.25723528](https://doi.org/10.5281/zenodo.25723528)  
+**Concept DOI (all versions):** [10.5281/zenodo.25723527](https://doi.org/10.5281/zenodo.25723527)  
 **Study dataset:** PRIDE Archive accession [PXD021538](https://www.ebi.ac.uk/pride/archive/projects/PXD021538)  
 **Primary publication:** Contini et al. (2021), *Top-Down Proteomics of Human Saliva Highlights Anti-inflammatory, Antioxidant, and Antimicrobial Defense Responses in Alzheimer Disease*. [https://doi.org/10.3389/fnins.2021.668852](https://doi.org/10.3389/fnins.2021.668852)
 
@@ -155,13 +157,19 @@ The expected Leu-enkephalin area at 25 µM must come from the actual calibration
 ## Data availability and provenance
 
 - Raw study files are not redistributed here. The public dataset is available from PRIDE under accession [PXD021538](https://www.ebi.ac.uk/pride/archive/projects/PXD021538).
-- The manuscript's supplementary data are linked by DOI [10.3389/fnins.2021.668852.s001](https://doi.org/10.3389/fnins.2021.668852.s001).
+- The manuscript's supplementary data are linked by DOI [10.3389/fns.2021.668852.s001](https://doi.org/10.3389/fns.2021.668852.s001).
 - The CSVs under `data/derived/` are curated aggregate or audit tables used to regenerate the figures. Source licensing and attribution notes are provided in `DATA_LICENSE.md`. Figure 1 also uses the included 43-record metadata snapshot at `data/source_manifests/PXD021538_file_manifest.csv`. Their individual columns and provenance are described in `docs/DATA_DICTIONARY.md` and `FIGURE_REPRODUCIBILITY.md`. Re-running the figure script reproduces the plots from these curated CSVs; it does not rerun the upstream manual curation from RAW files.
 - No participant-level XIC/TPC table, validated MGF-to-donor crosswalk, or final PD 2.2 result package is included.
 
 ## Citation
 
-See `CITATION.cff`. No DOI has been assigned to this software release yet. A DOI should only be added after a versioned archive is deposited (for example, through Zenodo) and the metadata are checked.
+Cite the versioned software release as:
+
+> Golbedagh, M. (2026). *PXD021538 Computational Audit and Sample-Level XIC Pipeline* (Version 0.1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25723528
+
+For citations that should always resolve to the latest version, use the concept DOI: [10.5281/zenodo.25723527](https://doi.org/10.5281/zenodo.25723527).
+
+The citation metadata are also provided in `CITATION.cff`.
 
 ## License
 
